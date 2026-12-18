@@ -1,0 +1,1 @@
+@include('errors.standalone', ['code' => 500, 'title' => 'Something went wrong', 'text' => 'The problem has been logged. Your last action may not have been saved: check your bookings before trying again.'])

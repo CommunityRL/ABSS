@@ -1,0 +1,1 @@
+@include('errors.page', ['code' => 403, 'title' => 'You do not have access to this page', 'text' => 'This page belongs to another account or role. If you think you should see it, ask an administrator.'])
